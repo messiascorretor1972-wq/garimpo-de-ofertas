@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Todas as ofertas — Garimpo de Ofertas</title>
+<meta name="description" content="Todas as ofertas garimpadas em Amazon, Mercado Livre, Shopee, Awin e Nike. Filtre por categoria ou loja e ache o que procura.">
+<link rel="canonical" href="https://SEU-DOMINIO.com.br/produtos.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">Garimpo<span class="dot">.</span>de Ofertas</a>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="produtos.html" class="active">Ofertas</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<div class="disclosure">
+  ⛏️ Este site usa links de afiliado. Se você comprar por aqui, a gente pode ganhar uma comissão — sem custo extra pra você.
+</div>
+
+<section class="container" style="padding-top:40px">
+  <div class="section-head">
+    <h2>Todas as ofertas</h2>
+    <span class="sub" id="result-count"></span>
+  </div>
+
+  <div class="search-row">
+    <input id="search-input" type="text" placeholder="Buscar produto (ex: fone, tênis, air fryer)…">
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="todos">Tudo</button>
+    <button class="filter-btn" data-filter="eletronicos">Eletrônicos</button>
+    <button class="filter-btn" data-filter="moda">Moda</button>
+    <button class="filter-btn" data-filter="casa">Casa</button>
+    <button class="filter-btn" data-filter="amazon">Amazon</button>
+    <button class="filter-btn" data-filter="mercadolivre">Mercado Livre</button>
+    <button class="filter-btn" data-filter="shopee">Shopee</button>
+    <button class="filter-btn" data-filter="nike">Nike</button>
+  </div>
+
+  <div id="product-grid" class="grid">
+    <div class="empty-state">Carregando ofertas…</div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Garimpo de Ofertas</span>
+      <span>Preços e disponibilidade sujeitos a alteração pelo lojista</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

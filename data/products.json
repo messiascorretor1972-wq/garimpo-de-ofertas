@@ -1,0 +1,68 @@
+[
+  {
+    "id": "p001",
+    "title": "Fone Bluetooth com cancelamento de ruído",
+    "category": "eletronicos",
+    "store": "amazon",
+    "priceOld": 349.90,
+    "priceNew": 219.90,
+    "image": "https://via.placeholder.com/400x400.png?text=Fone+Bluetooth",
+    "badge": "Garimpado",
+    "link": "https://www.amazon.com.br/dp/SEU-LINK-DE-AFILIADO-AQUI"
+  },
+  {
+    "id": "p002",
+    "title": "Tênis Nike Revolution 6",
+    "category": "moda",
+    "store": "nike",
+    "priceOld": 349.99,
+    "priceNew": 279.99,
+    "image": "https://via.placeholder.com/400x400.png?text=T%C3%AAnis+Nike",
+    "badge": "-20%",
+    "link": "https://www.awin1.com/cread.php?awinmid=SEU-MID-NIKE&awinaffid=SEU-AFFID&clickref=&p=https%3A%2F%2Fwww.nike.com.br%2F"
+  },
+  {
+    "id": "p003",
+    "title": "Air Fryer 5L Inox",
+    "category": "casa",
+    "store": "mercadolivre",
+    "priceOld": 429.00,
+    "priceNew": 299.00,
+    "image": "https://via.placeholder.com/400x400.png?text=Air+Fryer",
+    "badge": "Garimpado",
+    "link": "https://www.mercadolivre.com.br/social/SEU-USUARIO?matt_word=SEU-LINK-DE-AFILIADO"
+  },
+  {
+    "id": "p004",
+    "title": "Smartwatch com monitor cardíaco",
+    "category": "eletronicos",
+    "store": "shopee",
+    "priceOld": 189.90,
+    "priceNew": 99.90,
+    "image": "https://via.placeholder.com/400x400.png?text=Smartwatch",
+    "badge": "-47%",
+    "link": "https://s.shopee.com.br/SEU-LINK-DE-AFILIADO"
+  },
+  {
+    "id": "p005",
+    "title": "Mochila impermeável para notebook",
+    "category": "moda",
+    "store": "amazon",
+    "priceOld": 159.90,
+    "priceNew": 119.90,
+    "image": "https://via.placeholder.com/400x400.png?text=Mochila",
+    "badge": "Garimpado",
+    "link": "https://www.amazon.com.br/dp/SEU-LINK-DE-AFILIADO-AQUI"
+  },
+  {
+    "id": "p006",
+    "title": "Jogo de panelas antiaderentes 5 peças",
+    "category": "casa",
+    "store": "mercadolivre",
+    "priceOld": 349.00,
+    "priceNew": 259.00,
+    "image": "https://via.placeholder.com/400x400.png?text=Panelas",
+    "badge": "-26%",
+    "link": "https://www.mercadolivre.com.br/social/SEU-USUARIO?matt_word=SEU-LINK-DE-AFILIADO"
+  }
+]

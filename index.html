@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garimpo de Ofertas — as melhores promoções de Amazon, Mercado Livre, Shopee e Nike num só lugar</title>
+<meta name="description" content="A gente peneira milhares de produtos por dia em Amazon, Mercado Livre, Shopee, Awin e Nike pra te entregar só o ouro: as ofertas que realmente valem a pena.">
+<link rel="canonical" href="https://SEU-DOMINIO.com.br/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">Garimpo<span class="dot">.</span>de Ofertas</a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Início</a>
+      <a href="produtos.html">Ofertas</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<div class="disclosure">
+  ⛏️ Este site usa links de afiliado. Se você comprar por aqui, a gente pode ganhar uma comissão — sem custo extra pra você. <a href="sobre.html" style="text-decoration:underline">Saiba mais</a>.
+</div>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <p class="eyebrow">Garimpo diário · 4 lojas · 1 lugar só</p>
+      <h1>A gente peneira o mercado.<br>Você fica só com <em>o ouro</em>.</h1>
+      <p class="lead">Vasculhamos Amazon, Mercado Livre, Shopee, Awin e Nike todos os dias pra separar as ofertas que realmente valem o clique — o resto fica na peneira.</p>
+      <div class="hero-stats">
+        <div class="stat"><b>4</b><span>lojas parceiras</span></div>
+        <div class="stat"><b>100%</b><span>ofertas conferidas</span></div>
+        <div class="stat"><b>0</b><span>custo extra pra você</span></div>
+      </div>
+    </div>
+    <div class="sieve-visual" aria-hidden="true">
+      <div class="coin" style="top:8%; left:20%;">R$</div>
+      <div class="coin" style="top:34%; left:58%;">%</div>
+      <div class="coin" style="top:58%; left:12%;">R$</div>
+      <div class="coin" style="top:70%; left:66%;">%</div>
+      <div class="coin" style="top:20%; left:78%;">R$</div>
+    </div>
+  </div>
+</section>
+
+<div class="store-strip">
+  <div class="container">
+    <span class="label">Garimpando em:</span>
+    <span class="store-chip">Amazon</span>
+    <span class="store-chip">Mercado Livre</span>
+    <span class="store-chip">Shopee</span>
+    <span class="store-chip">Awin</span>
+    <span class="store-chip">Nike</span>
+  </div>
+</div>
+
+<section class="container">
+  <div class="section-head">
+    <h2>Achados de hoje</h2>
+    <span class="sub">atualizado automaticamente</span>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="todos">Tudo</button>
+    <button class="filter-btn" data-filter="eletronicos">Eletrônicos</button>
+    <button class="filter-btn" data-filter="moda">Moda</button>
+    <button class="filter-btn" data-filter="casa">Casa</button>
+    <button class="filter-btn" data-filter="amazon">Amazon</button>
+    <button class="filter-btn" data-filter="mercadolivre">Mercado Livre</button>
+    <button class="filter-btn" data-filter="shopee">Shopee</button>
+    <button class="filter-btn" data-filter="nike">Nike</button>
+  </div>
+
+  <div id="product-grid" class="grid">
+    <div class="empty-state">Carregando ofertas…</div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <div>
+      <h2>Não perca nenhum garimpo</h2>
+      <p>Receba as melhores ofertas do dia direto no seu e-mail.</p>
+    </div>
+    <form id="newsletter-form" class="cta-form">
+      <input type="email" required placeholder="seu@email.com">
+      <button class="btn btn-gold" type="submit">Quero receber</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Garimpo de Ofertas</h4>
+        <p style="max-width:32ch">Curadoria diária das melhores promoções em lojas online. Sem pagar mais caro, sem perder tempo procurando.</p>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <ul>
+          <li><a href="produtos.html">Ofertas</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lojas</h4>
+        <ul>
+          <li>Amazon</li>
+          <li>Mercado Livre</li>
+          <li>Shopee</li>
+          <li>Awin / Nike</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="sobre.html">Aviso de afiliado</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Garimpo de Ofertas</span>
+      <span>Preços e disponibilidade sujeitos a alteração pelo lojista</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

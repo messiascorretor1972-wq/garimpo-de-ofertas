@@ -1,68 +1,191 @@
-[
+data/products.json
+  [
+  {
+    "id": "ml001",
+    "title": "Furadeira Parafusadeira De Impacto 2 Baterias 21V + 46 Peças",
+    "category": "geral",
+    "store": "mercadolivre",
+    "priceOld": 338.9,
+    "priceNew": 187.05,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_656939-MLB113107136338_072026-F.webp",
+    "badge": "-44% OFF",
+    "link": "https://meli.la/2DGrZu9"
+  },
+  {
+    "id": "ml002",
+    "title": "Celular Samsung Galaxy A36 5G 256GB 8GB RAM Branco",
+    "category": "eletronicos",
+    "store": "mercadolivre",
+    "priceOld": 2855.72,
+    "priceNew": 1997.89,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_697102-MLA99477666220_112025-F.webp",
+    "badge": "-30% OFF",
+    "link": "https://meli.la/2D8EvuP"
+  },
+  {
+    "id": "ml003",
+    "title": "Principia Kit Essencial GL-03 + CH + VC + PS Sensível Dia/Noite",
+    "category": "geral",
+    "store": "mercadolivre",
+    "priceOld": 211.0,
+    "priceNew": 145.99,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_792011-MLA96077651979_102025-F.webp",
+    "badge": "-30% OFF",
+    "link": "https://meli.la/2UddoPW"
+  },
+  {
+    "id": "ml004",
+    "title": "Jogo Panelas Indução Cerâmica Viena 5 Peças Casambiente",
+    "category": "casa",
+    "store": "mercadolivre",
+    "priceOld": 699.0,
+    "priceNew": 427.4,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_715950-MLA96109896729_102025-F.webp",
+    "badge": "-38% OFF",
+    "link": "https://meli.la/1iZD7X8"
+  },
+  {
+    "id": "ml005",
+    "title": "Smart TV AOC DLED 32\" Wi-Fi Roku TV Quad Core 32S5155/78G",
+    "category": "eletronicos",
+    "store": "mercadolivre",
+    "priceOld": 1299.0,
+    "priceNew": 899.1,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_604677-MLA99856413557_112025-F.webp",
+    "badge": "Oferta imperdível -30%",
+    "link": "https://meli.la/1j6gLCk"
+  },
+  {
+    "id": "ml006",
+    "title": "Robô Aspirador de Pó WAP ROBOT W100 - 3 em 1",
+    "category": "casa",
+    "store": "mercadolivre",
+    "priceOld": 489.99,
+    "priceNew": 369.99,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_718143-MLA99930114129_112025-F.webp",
+    "badge": "-24% OFF",
+    "link": "https://meli.la/1ytZ8xi"
+  },
+  {
+    "id": "ml007",
+    "title": "Panela De Pressão Inox 5 Litros Fundo Triplo",
+    "category": "casa",
+    "store": "mercadolivre",
+    "priceOld": 425.0,
+    "priceNew": 282.62,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_877813-MLB114190080083_072026-F.webp",
+    "badge": "Oferta imperdível -33%",
+    "link": "https://meli.la/1mtyBFM"
+  },
+  {
+    "id": "ml008",
+    "title": "Torquímetro De Estalo Click 1/2 Pol 28-210 Nm - The Black Tools",
+    "category": "geral",
+    "store": "mercadolivre",
+    "priceOld": 309.9,
+    "priceNew": 147.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_896529-MLA99991829051_112025-F.webp",
+    "badge": "-52% OFF",
+    "link": "https://meli.la/1wqmvgF"
+  },
+  {
+    "id": "ml009",
+    "title": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Preto",
+    "category": "eletronicos",
+    "store": "mercadolivre",
+    "priceOld": 2212.86,
+    "priceNew": 1296.24,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_705075-MLA99943632917_112025-F.webp",
+    "badge": "Oferta imperdível -41%",
+    "link": "https://meli.la/1J4bozW"
+  },
+  {
+    "id": "ml010",
+    "title": "Smart TV TCL 55\" QLED 4K P8K Google TV 144Hz HDR10+ Dolby Atmos",
+    "category": "eletronicos",
+    "store": "mercadolivre",
+    "priceOld": 3099.0,
+    "priceNew": 2469.05,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_742774-MLA113356811449_062026-F.webp",
+    "badge": "Oferta relâmpago -20%",
+    "link": "https://meli.la/2gxUnhG"
+  },
+  {
+    "id": "ml011",
+    "title": "Fritadeira Air Fryer Oven AFON12LFG 12L Digital Mondial",
+    "category": "casa",
+    "store": "mercadolivre",
+    "priceOld": 548.9,
+    "priceNew": 437.0,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_685594-MLB112261821980_062026-F.webp",
+    "badge": "Oferta imperdível -20%",
+    "link": "https://meli.la/142qAob"
+  },
+  {
+    "id": "ml012",
+    "title": "Caixa Amplificada Connect Power Plus CM-550 Mondial",
+    "category": "eletronicos",
+    "store": "mercadolivre",
+    "priceOld": 929.9,
+    "priceNew": 416.13,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_849860-MLA99587833526_122025-F.webp",
+    "badge": "Oferta relâmpago -55%",
+    "link": "https://meli.la/2YFhRvQ"
+  },
+  {
+    "id": "ml013",
+    "title": "L'Oréal Professionnel Inforcer Kit Shampoo 300ml e Máscara 250ml",
+    "category": "geral",
+    "store": "mercadolivre",
+    "priceOld": 360.8,
+    "priceNew": 243.0,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_890250-MLA99419188412_112025-F.webp",
+    "badge": "-32% OFF",
+    "link": "https://meli.la/2oqBsKE"
+  },
+  {
+    "id": "ml014",
+    "title": "Perfume Sedutor Árabe Sabah 100ml Original Feminino",
+    "category": "geral",
+    "store": "mercadolivre",
+    "priceOld": 214.9,
+    "priceNew": 105.52,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_616706-MLB95602323080_102025-F.webp",
+    "badge": "Oferta imperdível -50%",
+    "link": "https://meli.la/2ddgz5T"
+  },
   {
     "id": "p001",
-    "title": "Fone Bluetooth com cancelamento de ruído",
+    "title": "[EXEMPLO] Fone Bluetooth com cancelamento de ruído",
     "category": "eletronicos",
     "store": "amazon",
-    "priceOld": 349.90,
-    "priceNew": 219.90,
+    "priceOld": 349.9,
+    "priceNew": 219.9,
     "image": "https://via.placeholder.com/400x400.png?text=Fone+Bluetooth",
-    "badge": "Garimpado",
+    "badge": "Exemplo",
     "link": "https://www.amazon.com.br/dp/SEU-LINK-DE-AFILIADO-AQUI"
   },
   {
     "id": "p002",
-    "title": "Tênis Nike Revolution 6",
+    "title": "[EXEMPLO] Tênis Nike Revolution 6",
     "category": "moda",
     "store": "nike",
     "priceOld": 349.99,
     "priceNew": 279.99,
     "image": "https://via.placeholder.com/400x400.png?text=T%C3%AAnis+Nike",
-    "badge": "-20%",
+    "badge": "Exemplo",
     "link": "https://www.awin1.com/cread.php?awinmid=SEU-MID-NIKE&awinaffid=SEU-AFFID&clickref=&p=https%3A%2F%2Fwww.nike.com.br%2F"
   },
   {
-    "id": "p003",
-    "title": "Air Fryer 5L Inox",
-    "category": "casa",
-    "store": "mercadolivre",
-    "priceOld": 429.00,
-    "priceNew": 299.00,
-    "image": "https://via.placeholder.com/400x400.png?text=Air+Fryer",
-    "badge": "Garimpado",
-    "link": "https://www.mercadolivre.com.br/social/SEU-USUARIO?matt_word=SEU-LINK-DE-AFILIADO"
-  },
-  {
     "id": "p004",
-    "title": "Smartwatch com monitor cardíaco",
+    "title": "[EXEMPLO] Smartwatch com monitor cardíaco",
     "category": "eletronicos",
     "store": "shopee",
-    "priceOld": 189.90,
-    "priceNew": 99.90,
+    "priceOld": 189.9,
+    "priceNew": 99.9,
     "image": "https://via.placeholder.com/400x400.png?text=Smartwatch",
-    "badge": "-47%",
+    "badge": "Exemplo",
     "link": "https://s.shopee.com.br/SEU-LINK-DE-AFILIADO"
-  },
-  {
-    "id": "p005",
-    "title": "Mochila impermeável para notebook",
-    "category": "moda",
-    "store": "amazon",
-    "priceOld": 159.90,
-    "priceNew": 119.90,
-    "image": "https://via.placeholder.com/400x400.png?text=Mochila",
-    "badge": "Garimpado",
-    "link": "https://www.amazon.com.br/dp/SEU-LINK-DE-AFILIADO-AQUI"
-  },
-  {
-    "id": "p006",
-    "title": "Jogo de panelas antiaderentes 5 peças",
-    "category": "casa",
-    "store": "mercadolivre",
-    "priceOld": 349.00,
-    "priceNew": 259.00,
-    "image": "https://via.placeholder.com/400x400.png?text=Panelas",
-    "badge": "-26%",
-    "link": "https://www.mercadolivre.com.br/social/SEU-USUARIO?matt_word=SEU-LINK-DE-AFILIADO"
   }
 ]
+

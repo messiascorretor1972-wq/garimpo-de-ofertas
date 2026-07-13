@@ -1,5 +1,4 @@
-data/products.json
-  [
+[
   {
     "id": "ml001",
     "title": "Furadeira Parafusadeira De Impacto 2 Baterias 21V + 46 Peças",
@@ -188,4 +187,4 @@ data/products.json
     "link": "https://s.shopee.com.br/SEU-LINK-DE-AFILIADO"
   }
 ]
-
+  
